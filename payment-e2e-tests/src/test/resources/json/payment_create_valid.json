@@ -1,0 +1,12 @@
+{
+  "endUser": {
+    "fullName": "John Doe",
+    "phone": "99000000"
+  },
+  "order": {
+    "amount": {
+      "currency": "USD",
+      "value": "50"
+    }
+  }
+}
